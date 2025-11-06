@@ -1,0 +1,7 @@
+{
+  "name": "Jarvis: Local AI Assistant",
+  "description": "A privacy-focused, locally-run AI assistant that automates email, calendar, notes, and web tasks—controlled by voice, chat, or mobile. No data leaves your machine.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
